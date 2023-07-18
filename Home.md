@@ -72,8 +72,6 @@ The Delete WooCommerce Users Script can be customized based on your specific req
 
 ## License
 
-This script is provided under the terms of the [MIT License](https://opensource.org/licenses/MIT).
-
 Feel free to update and expand the wiki pages to provide comprehensive documentation and project information. Collaboration is encouraged, so please contribute and help improve the wiki for the benefit of all project stakeholders.
 
 Happy documenting and collaborating!
